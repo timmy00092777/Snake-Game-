@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Snake Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>🐍 Snake Pro</h1>
+<p class="credit">Created by <span>Timmy Abdul</span></p>
+  <div class="top-bar">
+    <div>Score: <span id="score">0</span></div>
+    <div>High Score: <span id="highScore">0</span></div>
+  </div>
+
+  <canvas id="game" width="400" height="400"></canvas>
+
+  <div class="controls">
+    <select id="level">
+      <option value="1">Easy Obstacles</option>
+      <option value="2">Medium Obstacles</option>
+      <option value="3">Hard Obstacles</option>
+    </select>
+
+    <select id="difficulty">
+      <option value="8">Slow</option>
+      <option value="6">Normal</option>
+      <option value="4">Fast</option>
+    </select>
+
+    <button onclick="startGame()">Start</button>
+    <button onclick="quitGame()">Quit</button>
+  </div>
+
+  <p class="hint">Use Arrow Keys • Press <b>P</b> to Pause</p>
+
+</div>
+
+<div id="gameOverBox" class="game-over hidden">
+  <h2>Game Over</h2>
+  <button onclick="startGame()">Play Again</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
